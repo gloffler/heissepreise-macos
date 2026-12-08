@@ -4,7 +4,7 @@
 
 **Search Austrian supermarket prices instantly: native, local and keyboard-driven.**
 
-A fast native client for the price database [heisse-preise.io](https://heisse-preise.io).
+An unofficial fast native client for the price database [heisse-preise.io](https://heisse-preise.io).
 It searches more than 160,000 products from 10 retailers in memory, in milliseconds.
 
 [![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](https://swift.org)
